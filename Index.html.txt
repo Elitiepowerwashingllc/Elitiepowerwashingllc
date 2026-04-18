@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Power Washing LLC</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:#f5f7fa;
+}
+
+header {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+  background-size: cover;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+header h1 {
+  font-size:40px;
+}
+
+header p {
+  font-size:18px;
+}
+
+button {
+  background:#1e90ff;
+  border:none;
+  padding:12px 20px;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+nav {
+  background:white;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+  margin:10px;
+  text-decoration:none;
+  color:#333;
+  font-weight:bold;
+}
+
+section {
+  padding:40px 20px;
+}
+
+.services {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap:20px;
+}
+
+.card {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+}
+
+.gallery img {
+  width:100%;
+  border-radius:10px;
+}
+
+.contact {
+  background:#0a3d62;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+input, select {
+  padding:10px;
+  margin:10px;
+  width:80%;
+  max-width:300px;
+  border-radius:5px;
+  border:none;
+}
+
+footer {
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Elite Power Washing LLC</h1>
+  <p>Transformamos tu hogar y tu vehículo como nuevos</p>
+  <button onclick="document.getElementById('contacto').scrollIntoView()">Reservar Ahora</button>
+</header>
+
+<nav>
+  <a href="#servicios">Servicios</a>
+  <a href="#trabajo">Mi Trabajo</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="servicios">
+  <h2>Servicios Profesionales</h2>
+  <div class="services">
+    <div class="card">🏠 Limpieza de casas</div>
+    <div class="card">🚗 Lavado de autos</div>
+    <div class="card">🪟 Window Cleaning</div>
+    <div class="card">🧹 Gutter Cleaning</div>
+    <div class="card">🎨 Pintura</div>
+    <div class="card">🛠️ Reparación de pisos</div>
+  </div>
+</section>
+
+<section id="trabajo">
+  <h2>Resultados Reales</h2>
+  <div class="services gallery">
+    <img src="https://images.unsplash.com/photo-1597002973852-fcc8b3a1b8c1">
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Reserva tu servicio</h2>
+  <p>📞 (Pon tu número aquí)</p>
+  <p>📧 (Pon tu email aquí)</p>
+
+  <form>
+    <input type="text" placeholder="Nombre" required><br>
+    <input type="tel" placeholder="Teléfono" required><br>
+    <input type="date" required><br>
+    <select>
+      <option>Selecciona servicio</option>
+      <option>Limpieza de casa</option>
+      <option>Lavado de auto</option>
+      <option>Window Cleaning</option>
+      <option>Gutter Cleaning</option>
+    </select><br>
+    <button type="submit">Reservar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Elite Power Washing LLC</p>
+</footer>
+
+</body>
+</html>
